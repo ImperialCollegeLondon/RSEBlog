@@ -9,7 +9,7 @@ dependencies = [
     "mkdocs-material>=9.7.7,<10",
     "pre-commit>=4.6.2,<5",
     "mkdocs-caption>=1.2.0,<2",
-    "python-markdown-math>=0.8,<0.10",
+    "python-markdown-math>=0.8,<0.11",
     "mkdocs-rss-plugin>=1.19.0,<2",
 ]
 
